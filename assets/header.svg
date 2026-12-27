@@ -1,0 +1,119 @@
+<svg width="1000" height="240" viewBox="0 0 1000 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Purva Naresh Patil - Software Engineer and Computer Science Student">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="50%" stop-color="#0a0f24"/>
+      <stop offset="100%" stop-color="#060c1f"/>
+    </linearGradient>
+
+    <radialGradient id="glowPurple" cx="0.18" cy="0.22" r="0.55">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#6c3bff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0a0f24" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowCyan" cx="0.84" cy="0.72" r="0.52">
+      <stop offset="0%" stop-color="#00d9ff" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#00b4d8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0a0f24" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#a855f7" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#00d9ff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#00d9ff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="220" y1="0" x2="780" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#a5f3fc"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1000" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#1e293b" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#00d9ff" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38bdf8" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="996" height="236" rx="16"/>
+    </clipPath>
+
+    <style>
+      .pulse { animation: pulse 2.6s ease-in-out infinite; }
+      .drift1 { animation: drift 9s ease-in-out infinite alternate; }
+      .drift2 { animation: drift 11s ease-in-out infinite alternate-reverse; }
+      .fadeIn { animation: fadeIn 1s ease-out forwards; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes drift {
+        0% { transform: translate(0px, 0px); }
+        100% { transform: translate(16px, -8px); }
+      }
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(6px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base gradient -->
+    <rect x="0" y="0" width="1000" height="240" fill="url(#bg)"/>
+    <!-- Subtle engineering grid -->
+    <rect x="0" y="0" width="1000" height="240" fill="url(#grid)"/>
+
+    <!-- Ambient glowing orbs -->
+    <circle class="drift1" cx="190" cy="56" r="240" fill="url(#glowPurple)"/>
+    <circle class="drift2" cx="830" cy="180" r="240" fill="url(#glowCyan)"/>
+
+    <!-- Decorative corner circuit accents -->
+    <g stroke-opacity="0.35" stroke-width="1.2">
+      <path d="M 30 50 L 70 50 L 86 34 L 130 34" stroke="#a855f7" fill="none"/>
+      <circle cx="130" cy="34" r="2.5" fill="#a855f7"/>
+      <circle cx="30" cy="50" r="2.5" fill="#a855f7" class="pulse"/>
+
+      <path d="M 970 190 L 930 190 L 914 206 L 870 206" stroke="#00d9ff" fill="none"/>
+      <circle cx="870" cy="206" r="2.5" fill="#00d9ff"/>
+      <circle cx="970" cy="190" r="2.5" fill="#00d9ff" class="pulse"/>
+    </g>
+
+    <!-- Status Pill -->
+    <g transform="translate(382, 42)" class="fadeIn">
+      <rect x="0" y="0" width="236" height="28" rx="14" fill="#0f172a" fill-opacity="0.88" stroke="#334155" stroke-width="1"/>
+      <circle cx="18" cy="14" r="4" fill="#00d9ff" class="pulse"/>
+      <text x="126" y="18" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.1">NAVI MUMBAI, INDIA</text>
+    </g>
+
+    <!-- Main Name -->
+    <text x="500" y="128" text-anchor="middle" fill="url(#nameGrad)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="0.8" class="fadeIn">
+      Purva Naresh Patil
+    </text>
+
+    <!-- Subtitle -->
+    <text x="500" y="164" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="15" font-weight="500" letter-spacing="1.4">
+      <tspan fill="#a855f7">&lt;</tspan>
+      <tspan fill="#e2e8f0"> Software Engineer  ·  Computer Science Student </tspan>
+      <tspan fill="#00d9ff">/&gt;</tspan>
+    </text>
+
+    <!-- Subtle highlight bar -->
+    <rect x="330" y="188" width="340" height="2" rx="1" fill="url(#accentLine)"/>
+
+    <!-- Minimal micro-metadata -->
+    <text x="500" y="212" text-anchor="middle" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11.5" letter-spacing="0.8">
+      FULL-STACK  ·  AI / ML  ·  DATA ANALYTICS  ·  DOCUMENT FORENSICS
+    </text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1.5" y="1.5" width="997" height="237" rx="16" stroke="url(#borderGrad)" stroke-width="1.5" fill="none"/>
+</svg>

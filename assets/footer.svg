@@ -1,0 +1,26 @@
+<svg width="1000" height="100" viewBox="0 0 1000 100" fill="none" xmlns="http://www.w3.org/2000/svg" role="presentation">
+  <defs>
+    <linearGradient id="wave1" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#00d9ff" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#6c3bff" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="50%" stop-color="#0a0f24"/>
+      <stop offset="100%" stop-color="#050816"/>
+    </linearGradient>
+    <linearGradient id="topStroke" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#a855f7" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#00d9ff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#00d9ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,44 C180,82 320,10 500,48 C680,86 820,18 1000,46 L1000,100 L0,100 Z" fill="url(#wave1)"/>
+  <path d="M0,56 C200,24 350,86 540,52 C720,18 860,76 1000,54 L1000,100 L0,100 Z" fill="url(#wave2)"/>
+  <path d="M0,56 C200,24 350,86 540,52 C720,18 860,76 1000,54" stroke="url(#topStroke)" stroke-width="1.5" fill="none"/>
+  <text x="500" y="84" text-anchor="middle" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11.5" letter-spacing="0.8">
+    BUILT WITH PURPOSE  ·  GITHUB.COM/PURVA2907
+  </text>
+</svg>
